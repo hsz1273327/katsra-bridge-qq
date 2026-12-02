@@ -1,6 +1,6 @@
 {
   "name": "katsra-bridge-qq",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "Official QQ Bot bridge plugin for OpenKatsura — connect QQ private & group chats via QQ Open Platform WebSocket API.",
   "license": "Apache-2.0",

@@ -24,7 +24,7 @@ npm run build
 cp -r dist ~/.katsura/plugins/bridge-qq
 ```
 
-Restart OpenKatsura, enable **Full-access community plugins** in **Settings → Plugins (设置 → 插件)**, then open **Settings → Social Platforms (设置 → 社交平台)** to configure your QQ Bot **AppID** and **AppSecret**.
+Restart OpenKatsura, open **Settings → Plugins (设置 → 插件)**, click the **Permissions (权限)** button on **QQ 机器人** to grant **`app/bridge.provide`** (no legacy v1 global full-access switch needed), then open **Settings → Social Platforms (设置 → 社交平台)** to create a Workstation with your QQ Bot **AppID** and **AppSecret**.
 
 ---
 
