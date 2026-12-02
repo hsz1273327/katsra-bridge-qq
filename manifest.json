@@ -1,8 +1,15 @@
 {
+  "manifestVersion": "1.1",
   "id": "bridge-qq",
   "name": "QQ 机器人",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "通过 QQ 开放平台 v2 API 与 WebSocket 长连接接入 QQ 频道、群聊与私信。",
-  "trust": "full-access",
-  "activationEvents": ["onStartup"]
+  "entry": "index.js",
+  "execution": "in-process",
+  "capabilities": [
+    "app/bridge.provide"
+  ],
+  "activation": {
+    "mode": "on-startup"
+  }
 }

@@ -116,7 +116,18 @@ export default class BridgeQQPlugin {
       log?.warn?.("bridge-qq plugin loaded without event bus");
       return;
     }
-    const result = await bus.request("bridge:register-provider", { provider: qqBridgeProvider });
+    let result: any;
+    try {
+      result = await bus.request("bridge:register-provider", { provider: qqBridgeProvider });
+    } catch (err: any) {
+      if (err?.code === "PLUGIN_CAPABILITY_NOT_GRANTED") {
+        log?.info?.(
+          'bridge-qq is waiting for user permission "app/bridge.provide" in Settings → Plugins',
+        );
+        return;
+      }
+      throw err;
+    }
     if (result?.ok === false) {
       throw new Error(result.error || "failed to register bridge-qq provider");
     }
